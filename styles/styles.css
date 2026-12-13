@@ -32,6 +32,7 @@ body {
 }
 
 .container {
+  position: relative;
   max-width: 1400px;
   margin: 0 auto;
   padding: 0 15px;
@@ -106,7 +107,6 @@ nav > ul {
 }
 
 main > section {
-  position: relative;
   background: linear-gradient(
     135deg,
     rgba(255, 247, 237, 0.9),
@@ -118,8 +118,8 @@ main > section {
 
 .recipe-badge {
   position: absolute;
-  top: 15px;
-  right: 15px;
+  top: 52px;
+  right: 70px;
   background-color: var(--accent-color);
   color: #ffffff;
   font-weight: 700;
